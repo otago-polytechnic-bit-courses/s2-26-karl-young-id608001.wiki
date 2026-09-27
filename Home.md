@@ -5,5 +5,6 @@ Welcome to the project Wiki!
 
 ---
 ## Contents
+ - [[TookABook]]
  - [[Original App Idea]]
  - [[Python Helper]]
