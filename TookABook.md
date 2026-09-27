@@ -14,6 +14,8 @@ A user uploads a book, reads it and sees their reading progress.
 
 ## Requirement list 
 
+A full list of the 20 I came up with. 
+
 As a reader, I want to upload books so I can have all my reading in one place.
 
 As a reader, I want to be able to open my books in the app so that I can read them easily.  
@@ -38,18 +40,18 @@ As a reader, I want want to be able to change the text size so that i can make r
 
 As a reader, I want to be able to search through my books so I can find one when I have lots of them. 
 
-As a reader, I want to be able to filter by genre so I can see which books I have in that genre.
+As a reader, I want to filter by genre to see which books I have in that genre.
 
 As a reader, I want to be able to sort my books by author so that I can find all the books by a single author.
 
 As a student, I want to be able to bookmark a page so that I don't lose an important note.
 
-As a reader, I want to change the app's theme so that it looks the way I want it to.
+As a reader, I want to change the app's theme so that it looks the way I want.
 
-As a reader, I want to be able to remove a book I don't like because I don't want to read it again
+As a reader, I want to be able to remove a book I don't like because I don't want to read it again.
 
 As a reader, I want to view my reading stats to see if I'm reading enough per month.h
 
-As a reader, I want to validate my uploads to confirm they have been uploaded successfully.
+As a reader, I want to validate that my uploads have been successfully uploaded.
 
 As a reader, I want the app to sync my reading progress across devices so I can continue reading.
