@@ -36,7 +36,7 @@ As a reader, I want to view my reading stats to see if I'm reading enough per mo
 
 ---
 
-## Requirement list 
+## Full Requirement List 
 
 A full list of the 20 I came up with. 
 
