@@ -12,12 +12,6 @@ A user uploads a book, reads it and sees their reading progress.
 
 ---
 
-### MoSCoW
-- Must Have
-- Should Have
-- Could Have
-- Won't Have (for now)
-
 ## 10 Requirements 
 
 As a reader, I want to upload books so I can have all my reading in one place. - M
@@ -39,6 +33,12 @@ As a student, I want to be able to bookmark a page so that I don't lose an impor
 As a reader, I want to be able to log in and see my uploaded books so that I know they are safe and in one place. - M
 
 As a reader, I want to view my reading stats to see if I'm reading enough per month - W
+
+### MoSCoW
+- Must Have
+- Should Have
+- Could Have
+- Won't Have (for now)
 
 ---
 
