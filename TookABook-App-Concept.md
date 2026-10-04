@@ -12,27 +12,33 @@ A user uploads a book, reads it and sees their reading progress.
 
 ---
 
+### MoSCoW
+- Must Have
+- Should Have
+- Could Have
+- Won't Have (for now)
+
 ## 10 Requirements 
 
-As a reader, I want to upload books so I can have all my reading in one place.
+As a reader, I want to upload books so I can have all my reading in one place. - M
 
-As a reader, I want to be able to open my books in the app so that I can read them easily.
+As a reader, I want to be able to open my books in the app so that I can read them easily. - M
 
-As a reader, I want the app to remember my progress so that I can continue where I left off.
+As a reader, I want the app to remember my progress so that I can continue where I left off. - S
 
-As a student, I want to be able to read PDFs both horizontally and vertically so that I can read different types of PDFs.
+As a student, I want to be able to read PDFs both horizontally and vertically so that I can read different types of PDFs. - C
 
-As a reader, I want to adjust the text size to make reading easier on my eyes.
+As a reader, I want to adjust the text size to make reading easier on my eyes. - S
 
-As a reader, I want to be able to search through my books so I can find one when I have lots of them.
+As a reader, I want to be able to search through my books so I can find one when I have lots of them. - S
 
-As a reader, I want to filter by genre to see which books I have in that genre.
+As a reader, I want to filter by genre to see which books I have in that genre. - C
 
-As a student, I want to be able to bookmark a page so that I don't lose an important note.
+As a student, I want to be able to bookmark a page so that I don't lose an important note. - S
 
-As a reader, I want to be able to log in and see my uploaded books so that I know they are safe and in one place.
+As a reader, I want to be able to log in and see my uploaded books so that I know they are safe and in one place. - M
 
-As a reader, I want to view my reading stats to see if I'm reading enough per month
+As a reader, I want to view my reading stats to see if I'm reading enough per month - W
 
 ---
 
