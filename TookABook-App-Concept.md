@@ -35,6 +35,8 @@ As a reader, I want to be able to log in and see my uploaded books so that I kno
 As a reader, I want to view my reading stats to see if I'm reading enough per month - W
 
 ### MoSCoW
+
 The MoSCoW prioritisation technique was used to rank all requirements. Features were categorised as Must Have (M), Should Have (S), Could Have (C), or Won't Have (W) based on their importance to the delivery of a functional first release of the application.
+
 ---
 
