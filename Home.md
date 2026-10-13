@@ -6,7 +6,7 @@ Welcome to the project Wiki!
 ---
 ## Contents
  - [[TookABook App Concept]]
- - [[ Full Requirements List]]
+ - [[Full Requirements List]]
  - [[System Design]]
  - [[Original App Idea]]
  - [[Python Helper]]
