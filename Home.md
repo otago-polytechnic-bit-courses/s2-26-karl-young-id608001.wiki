@@ -11,5 +11,5 @@ Welcome to the project Wiki!
  - [[API Design]]
  - [[Original App Idea]]
 
-# Not for the project
+### Not for the project
  - [[Python Helper]]
