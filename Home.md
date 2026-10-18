@@ -8,5 +8,8 @@ Welcome to the project Wiki!
  - [[TookABook App Concept]]
  - [[Full Requirements List]]
  - [[System Design]]
+ - [[API Design]]
  - [[Original App Idea]]
+
+# Not for the project
  - [[Python Helper]]
