@@ -3,9 +3,9 @@
 | HTTP Method | URL | Description | Authentication | Roles | Body Parameters |
 |-------------|-----|-------------|----------------|-------|-----------------|
 | POST | `/api/login/` | Authenticate a user and return a JWT token | No | Any | `email`, `password` |
-| POST | `/api/books/upload/` | Upload a PDF or eBook to the user's library | Yes | Authenticated User | `file` |
 | GET  | `/api/books/` | Retrieve all books belonging to the authenticated user | Yes | Authenticated User | - |
 | GET  | `/api/books/{id}/` | Retrieve details of a specific book | Yes | Owner Only | - |
+| POST | `/api/books/upload/` | Upload a PDF or eBook to the user's library | Yes | Authenticated User | `file` |
 
 ---
 
@@ -107,6 +107,8 @@ Authenticated users only.
 
 ```json
 {
+  "id": 15,
+  "title": "Thunder Road",
   "detail": "Book uploaded successfully."
 }
 ```
