@@ -156,6 +156,14 @@ Only the owner of the book can access this resource.
 
 ### Error Responses
 
+401 Unauthorized
+
+```json
+{
+  "detail": "Please log in before uploading a book."
+}
+```
+
 403 Forbidden
 
 ```json
