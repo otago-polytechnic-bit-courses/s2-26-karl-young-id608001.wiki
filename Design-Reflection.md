@@ -13,7 +13,7 @@ Uploaded files are stored and linked to the user's account, making them availabl
 
 ## Why did you select these over the other eight requirements?
 
-These features were selected because they form two of the three core features required for the application to function. Users must be able to log in so the app can identify them and retrieve their personal data. Users must also be able to upload books, as the application relies on user-provided content rather than supplying its own books. 
+These features were selected because they form two of the three core features required for the application to function and are dependencies for most other features. Users must be able to log in so the app can identify them and retrieve their personal data. Users must also be able to upload books, as the application relies on user-provided content rather than supplying its own books. 
 
 Without these features, the application would not fulfil its intended purpose as a personal digital library. 
 While other requirements, such as tracking reading progress or bookmarking pages, improve the user experience, they are not essential to the application's basic functionality.
