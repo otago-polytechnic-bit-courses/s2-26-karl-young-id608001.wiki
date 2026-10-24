@@ -9,6 +9,7 @@ Welcome to the project Wiki!
  - [[Full Requirements List]]
  - [[System Design]]
  - [[API Design]]
+ - [[Design Reflection]]
  - [[Original App Idea]]
 
 ### Not for the project
