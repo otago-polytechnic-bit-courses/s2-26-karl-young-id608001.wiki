@@ -1,7 +1,7 @@
 
 ## Sprint 1 - Core User Access
 
-### Goal
+**Goal**
 Users can create an account, log in and upload books to their personal library.
 
 ### Requirements
