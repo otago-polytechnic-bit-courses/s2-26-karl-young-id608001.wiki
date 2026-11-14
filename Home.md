@@ -7,6 +7,7 @@ Welcome to the project Wiki!
 ## Contents
  - [[TookABook App Concept]]
  - [[Full Requirements List]]
+ - [[Sprint Planning]]
  - [[System Design]]
  - [[API Design]]
  - [[Design Reflection]]
