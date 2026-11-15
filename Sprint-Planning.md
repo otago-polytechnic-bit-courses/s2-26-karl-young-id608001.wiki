@@ -87,6 +87,8 @@ The reader functionality is necessary afterwards, as it is part of the applicati
 Completing these requirements creates a complete user flow where users can upload a book, view it in their library, and open it for reading. 
 This reduces project risk by validating the application's most important functionality before adding future enhancements such as reading progress, bookmarks, and search features.
 
+---
+
 
 
 
