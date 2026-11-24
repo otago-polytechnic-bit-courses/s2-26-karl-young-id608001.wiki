@@ -12,7 +12,7 @@ Welcome to the project Wiki!
  - [[API Design]]
  - [[Design Reflection]]
  - [[Original App Idea]]
- - [[Project managment]]
+ - [[Project Managment]]
  - [[UAT Test Plan]]
  - [[UAT Feedback Form]]
 
