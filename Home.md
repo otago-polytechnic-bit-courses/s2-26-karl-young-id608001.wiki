@@ -11,10 +11,11 @@ Welcome to the project Wiki!
  - [[System Design]]
  - [[API Design]]
  - [[Design Reflection]]
- - [[Original App Idea]]
+
  - [[Project Management]]
  - [[UAT Test Plan]]
  - [[UAT Feedback Form]]
+ - [[Wireframes]]
 
 ### Not for the project
  - [[Python Helper]]
